@@ -9,9 +9,12 @@
         "command": "love"
       },
       "args": [
-        "game/",
+        "game",
         "debug"
       ],
+      "scriptRoots": [
+        "game"
+      ]
     },
     {
       "type": "lua-local",
